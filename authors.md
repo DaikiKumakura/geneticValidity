@@ -7,7 +7,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/DaikiKumakura/targetaxes/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/DaikiKumakura/targetaxes/blob/v0.1.0/DESCRIPTION)
 
 Kumakura D (2026). *targetaxes: Genetic Target Validity and Clinical
 Success as Separate Axes*. R package version 0.1.0,
