@@ -1,5 +1,5 @@
 target_axes <- function(pairs, karim = NULL, sources = c("mlgps", "raregps"),
-                        dir = tools::R_user_dir("targetaxes", "cache")) {
+                        dir = tools::R_user_dir("geneticValidity", "cache")) {
   if (is.character(pairs) && length(pairs) == 1L)
     pairs <- utils::read.delim(pairs, sep = if (grepl("\\.csv$", pairs)) "," else "\t",
                                stringsAsFactors = FALSE)

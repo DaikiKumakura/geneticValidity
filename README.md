@@ -1,10 +1,10 @@
-# targetaxes
+# geneticValidity
 
 <!-- badges: start -->
-[![R-CMD-check](https://github.com/DaikiKumakura/targetaxes/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/DaikiKumakura/targetaxes/actions/workflows/R-CMD-check.yaml)
+[![R-CMD-check](https://github.com/DaikiKumakura/geneticValidity/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/DaikiKumakura/geneticValidity/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
-`targetaxes` reports two things about a gene and a disease, side by side and never merged into one number:
+`geneticValidity` reports two things about a gene and a disease, side by side and never merged into one number:
 
 1. **Genetic target validity**: the published [ML-GPS](https://doi.org/10.1038/s41467-024-53333-y) and
    [RareGPS](https://doi.org/10.1186/s13073-026-01671-5) scores of the gene–phecode pair, with their percentile.
@@ -17,15 +17,15 @@ reverse. Keeping the two apart makes that visible.
 ## Installation
 
 ```r
-install.packages("targetaxes", repos = c("https://daikikumakura.r-universe.dev", "https://cloud.r-project.org"))
+install.packages("geneticValidity", repos = c("https://daikikumakura.r-universe.dev", "https://cloud.r-project.org"))
 # or
-# remotes::install_github("DaikiKumakura/targetaxes")
+# remotes::install_github("DaikiKumakura/geneticValidity")
 ```
 
 ## Example
 
 ```r
-library(targetaxes)
+library(geneticValidity)
 pairs <- data.frame(gene = c("PCSK9", "MYH7", "IL23R"),
                     phecode = c("EM_239.1", "CV_414.1", "GI_522.11"))
 target_axes(pairs)   # downloads the predictions once (about 500 MB) and caches them
@@ -68,7 +68,7 @@ phecodes and RareGPS 161 uncommon and rare ones.
 
 ## Citation
 
-Cite this package (`citation("targetaxes")`, [`CITATION.cff`](CITATION.cff)) and the publications of the scores
+Cite this package (`citation("geneticValidity")`, [`CITATION.cff`](CITATION.cff)) and the publications of the scores
 you use, listed in [DATA_SOURCES.md](DATA_SOURCES.md). This package is not affiliated with their authors.
 
 ## License

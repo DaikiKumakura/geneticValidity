@@ -19,7 +19,7 @@ axes_sources <- function() {
 }
 
 
-axes_fetch <- function(source = c("mlgps", "raregps"), dir = tools::R_user_dir("targetaxes", "cache"), quiet = FALSE) {
+axes_fetch <- function(source = c("mlgps", "raregps"), dir = tools::R_user_dir("geneticValidity", "cache"), quiet = FALSE) {
   source <- match.arg(source)
   info <- axes_sources()[axes_sources()$source == source, ]
   processed <- file.path(dir, paste0(source, "_", info$md5, ".rds"))
@@ -35,7 +35,7 @@ axes_fetch <- function(source = c("mlgps", "raregps"), dir = tools::R_user_dir("
   }
   if (unname(tools::md5sum(archive)) != info$md5)
     stop("The downloaded file does not match the MD5 checksum of ", info$record_doi, ".")
-  tmp <- tempfile("targetaxes")
+  tmp <- tempfile("geneticValidity")
   on.exit(unlink(tmp, recursive = TRUE), add = TRUE)
   if (source == "mlgps") utils::unzip(archive, files = info$member, exdir = tmp)
   else utils::untar(archive, files = info$member, exdir = tmp)

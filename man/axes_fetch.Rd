@@ -2,7 +2,7 @@
 \alias{axes_fetch}
 \title{Download, verify and cache a prediction set}
 \usage{axes_fetch(source = c("mlgps", "raregps"),
-           dir = tools::R_user_dir("targetaxes", "cache"), quiet = FALSE)}
+           dir = tools::R_user_dir("geneticValidity", "cache"), quiet = FALSE)}
 \arguments{
 \item{source}{"mlgps" or "raregps".}
 \item{dir}{Cache directory.}

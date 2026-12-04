@@ -1,11 +1,11 @@
-library(targetaxes)
-stopifnot(setequal(getNamespaceExports("targetaxes"), c("target_axes", "axes_sources", "axes_fetch")))
+library(geneticValidity)
+stopifnot(setequal(getNamespaceExports("geneticValidity"), c("target_axes", "axes_sources", "axes_fetch")))
 src <- axes_sources()
 stopifnot(identical(src$source, c("mlgps", "raregps")), all(nchar(src$md5) == 32L))
 
 # Offline fixtures in the processed layout, cached under the names axes_fetch() looks for.
 dir <- tempfile("cache"); dir.create(dir)
-std <- getFromNamespace("standardize", "targetaxes")
+std <- getFromNamespace("standardize", "geneticValidity")
 ml_raw <- data.frame(Gene = c("PCSK9", "LDLR", "APOB", "PCSK9", "DUP", "DUP"),
                      Phecode = c("EM_239.1", "EM_239.1", "EM_239.1", "CV_401.1", "EM_239.1", "EM_239.1"),
                      `ML-GPS` = c(.78, .78, .70, .10, .5, .6),

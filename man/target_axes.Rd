@@ -2,7 +2,7 @@
 \alias{target_axes}
 \title{Assess genetic target validity and historical clinical success separately}
 \usage{target_axes(pairs, karim = NULL, sources = c("mlgps", "raregps"),
-            dir = tools::R_user_dir("targetaxes", "cache"))}
+            dir = tools::R_user_dir("geneticValidity", "cache"))}
 \arguments{
 \item{pairs}{Data frame, or a local CSV/TSV file, with columns gene (HGNC
 symbol) and phecode (phecodeX code, e.g. "EM_239.1"). Add indication_id

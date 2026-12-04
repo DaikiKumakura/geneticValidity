@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below, and cite the publications of the scores it reports."
-title: targetaxes
+title: geneticValidity
 type: software
 authors:
   - family-names: Kumakura
     given-names: Daiki
 version: 0.1.0
 license: GPL-3.0-only
-repository-code: https://github.com/DaikiKumakura/targetaxes
+repository-code: https://github.com/DaikiKumakura/geneticValidity

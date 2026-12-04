@@ -1,5 +1,5 @@
 # Downloads both prediction sets (about 500 MB) and checks values against the published files.
-library(targetaxes)
+library(geneticValidity)
 pairs <- data.frame(gene = c("PCSK9", "APOB", "MYH7", "SOD1", "IL23R"),
                     phecode = c("EM_239.1", "EM_239.1", "CV_414.1", "NS_323.3", "GI_522.11"))
 r <- target_axes(pairs)
