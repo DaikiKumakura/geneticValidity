@@ -11,4 +11,4 @@ Kept columns (checked 2026-12-04): ML-GPS `Gene`, `Phecode`, `ML-GPS`, `Any indi
 
 The clinical axis comes from [geneticPoS](https://github.com/DaikiKumakura/geneticPoS), whose sources are in its own DATA_SOURCES.md.
 
-The original genetic priority score (Duffy et al., *Nat Genet* 56:51–59, 2024) is not included: no terms permitting redistribution of its full score table were found. This package is not affiliated with the authors of the scores.
+The original genetic priority score (Duffy et al., *Nat Genet* 56:51–59, 2024) is not included: no terms permitting redistribution of its full score table were found. The side effect genetic priority score (SE-GPS; Duffy et al., *Nat Commun* 2025; Zenodo 15334136) is not included either: it predicts side effect risk rather than target validity, its record holds the input features (including indicators derived from HGMD and OMIM) rather than a final score table, and using it would mean recomputing the model. This package is not affiliated with the authors of the scores.
