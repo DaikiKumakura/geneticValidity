@@ -11,3 +11,6 @@ template:
 reference:
   - title: Functions
     contents: [validity_axes, validity_sources, validity_fetch]
+articles:
+  - title: Articles
+    contents: [articles/two-axes]
