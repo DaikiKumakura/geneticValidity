@@ -1,0 +1,7 @@
+^LICENSE$
+^NEWS\.md$
+^DATA_SOURCES\.md$
+^CITATION\.cff$
+^_pkgdown\.yml$
+^\.github$
+^reproducibility$

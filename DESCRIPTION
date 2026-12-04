@@ -1,0 +1,20 @@
+Package: targetaxes
+Type: Package
+Title: Genetic Target Validity and Clinical Success as Separate Axes
+Version: 0.1.0
+Authors@R: person("Daiki", "Kumakura", role = c("aut", "cre"),
+    email = "55353329+DaikiKumakura@users.noreply.github.com")
+Description: Returns, for user-supplied gene and disease pairs, two separate
+    assessments: genetic target validity, from the published gene-phecode
+    predictions of ML-GPS (Chen et al. 2024 <doi:10.1038/s41467-024-53333-y>)
+    and RareGPS (Chen et al. 2026 <doi:10.1186/s13073-026-01671-5>), and the
+    historical clinical launch proportion of the matching genetic support
+    group from 'geneticPoS'. The predictions are downloaded once from their
+    Zenodo records, checked against the published MD5 checksums and cached.
+License: GPL-3
+URL: https://github.com/DaikiKumakura/targetaxes
+BugReports: https://github.com/DaikiKumakura/targetaxes/issues
+Encoding: UTF-8
+Imports: stats, tools, utils
+Suggests: geneticPoS
+Additional_repositories: https://daikikumakura.r-universe.dev
