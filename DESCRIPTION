@@ -18,3 +18,4 @@ Encoding: UTF-8
 Imports: stats, tools, utils
 Suggests: geneticPoS
 Additional_repositories: https://daikikumakura.r-universe.dev
+Remotes: DaikiKumakura/geneticPoS
