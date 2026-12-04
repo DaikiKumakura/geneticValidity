@@ -10,7 +10,7 @@ a cached RDS file. Later calls reuse the cache.
 
 ``` r
 axes_fetch(source = c("mlgps", "raregps"),
-           dir = tools::R_user_dir("targetaxes", "cache"), quiet = FALSE)
+           dir = tools::R_user_dir("geneticValidity", "cache"), quiet = FALSE)
 ```
 
 ## Arguments

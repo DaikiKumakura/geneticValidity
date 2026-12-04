@@ -18,7 +18,7 @@ It is a past group outcome, not a probability for the pair.
 
 ``` r
 target_axes(pairs, karim = NULL, sources = c("mlgps", "raregps"),
-            dir = tools::R_user_dir("targetaxes", "cache"))
+            dir = tools::R_user_dir("geneticValidity", "cache"))
 ```
 
 ## Arguments
@@ -57,7 +57,7 @@ an independent prediction.
 
 The predictions are downloaded at first use, checked against the MD5
 checksums of their Zenodo records and cached; see
-[`axes_fetch`](https://daikikumakura.github.io/targetaxes/reference/axes_fetch.md).
+[`axes_fetch`](https://daikikumakura.github.io/geneticValidity/reference/axes_fetch.md).
 
 ## Value
 

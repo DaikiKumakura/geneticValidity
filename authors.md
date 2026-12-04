@@ -7,16 +7,16 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/DaikiKumakura/targetaxes/blob/v0.1.0/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/DaikiKumakura/geneticValidity/blob/main/DESCRIPTION)
 
-Kumakura D (2026). *targetaxes: Genetic Target Validity and Clinical
-Success as Separate Axes*. R package version 0.1.0,
-<https://github.com/DaikiKumakura/targetaxes>.
+Kumakura D (2026). *geneticValidity: Genetic Target Validity Scores
+Beside Clinical Success Benchmarks*. R package version 0.1.0,
+<https://github.com/DaikiKumakura/geneticValidity>.
 
     @Manual{,
-      title = {targetaxes: Genetic Target Validity and Clinical Success as Separate Axes},
+      title = {geneticValidity: Genetic Target Validity Scores Beside Clinical Success Benchmarks},
       author = {Daiki Kumakura},
       year = {2026},
       note = {R package version 0.1.0},
-      url = {https://github.com/DaikiKumakura/targetaxes},
+      url = {https://github.com/DaikiKumakura/geneticValidity},
     }

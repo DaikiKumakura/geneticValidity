@@ -1,7 +1,7 @@
-# targetaxes
+# geneticValidity
 
-`targetaxes` reports two things about a gene and a disease, side by side
-and never merged into one number:
+`geneticValidity` reports two things about a gene and a disease, side by
+side and never merged into one number:
 
 1.  **Genetic target validity**: the published
     [ML-GPS](https://doi.org/10.1038/s41467-024-53333-y) and
@@ -19,16 +19,16 @@ that visible.
 
 ``` r
 
-install.packages("targetaxes", repos = c("https://daikikumakura.r-universe.dev", "https://cloud.r-project.org"))
+install.packages("geneticValidity", repos = c("https://daikikumakura.r-universe.dev", "https://cloud.r-project.org"))
 # or
-# remotes::install_github("DaikiKumakura/targetaxes")
+# remotes::install_github("DaikiKumakura/geneticValidity")
 ```
 
 ## Example
 
 ``` r
 
-library(targetaxes)
+library(geneticValidity)
 pairs <- data.frame(gene = c("PCSK9", "MYH7", "IL23R"),
                     phecode = c("EM_239.1", "CV_414.1", "GI_522.11"))
 target_axes(pairs)   # downloads the predictions once (about 500 MB) and caches them
@@ -74,16 +74,16 @@ rare ones.
   the pair.
 - The original genetic priority score (Duffy et al. 2024) is not
   included; see
-  [DATA_SOURCES.md](https://daikikumakura.github.io/targetaxes/DATA_SOURCES.md).
+  [DATA_SOURCES.md](https://daikikumakura.github.io/geneticValidity/DATA_SOURCES.md).
 - `reproducibility/check_published_values.R` checks returned values
   against the published files.
 
 ## Citation
 
-Cite this package (`citation("targetaxes")`,
-[`CITATION.cff`](https://daikikumakura.github.io/targetaxes/CITATION.cff))
+Cite this package (`citation("geneticValidity")`,
+[`CITATION.cff`](https://daikikumakura.github.io/geneticValidity/CITATION.cff))
 and the publications of the scores you use, listed in
-[DATA_SOURCES.md](https://daikikumakura.github.io/targetaxes/DATA_SOURCES.md).
+[DATA_SOURCES.md](https://daikikumakura.github.io/geneticValidity/DATA_SOURCES.md).
 This package is not affiliated with their authors.
 
 ## License
