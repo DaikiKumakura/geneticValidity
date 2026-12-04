@@ -103,3 +103,9 @@ under CC BY 4.0.
 - [`validity_fetch()`](https://daikikumakura.github.io/geneticValidity/reference/validity_fetch.md)
   : Download, verify and cache a prediction set
 
+# Articles
+
+### Articles
+
+- [Reading genetic validity and clinical success side by
+  side](https://daikikumakura.github.io/geneticValidity/articles/two-axes.md):
