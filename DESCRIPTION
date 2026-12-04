@@ -1,7 +1,7 @@
 Package: geneticValidity
 Type: Package
 Title: Genetic Target Validity Scores Beside Clinical Success Benchmarks
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: person("Daiki", "Kumakura", role = c("aut", "cre"),
     email = "55353329+DaikiKumakura@users.noreply.github.com")
 Description: Returns, for user-supplied gene and disease pairs, two separate

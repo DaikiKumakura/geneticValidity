@@ -10,4 +10,4 @@ template:
     headings-font-weight: 500
 reference:
   - title: Functions
-    contents: [target_axes, axes_sources, axes_fetch]
+    contents: [validity_axes, validity_sources, validity_fetch]

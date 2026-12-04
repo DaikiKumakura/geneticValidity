@@ -1,4 +1,4 @@
-target_axes <- function(pairs, karim = NULL, sources = c("mlgps", "raregps"),
+validity_axes <- function(pairs, karim = NULL, sources = c("mlgps", "raregps"),
                         dir = tools::R_user_dir("geneticValidity", "cache")) {
   if (is.character(pairs) && length(pairs) == 1L)
     pairs <- utils::read.delim(pairs, sep = if (grepl("\\.csv$", pairs)) "," else "\t",
@@ -11,7 +11,7 @@ target_axes <- function(pairs, karim = NULL, sources = c("mlgps", "raregps"),
 
   # Axis 1: genetic target validity, from the published gene-phecode predictions.
   for (s in sources) {
-    ref <- readRDS(axes_fetch(s, dir = dir))
+    ref <- readRDS(validity_fetch(s, dir = dir))
     i <- match(key, paste(ref$gene, ref$phecode, sep = "\r"))
     out[[paste0(s, "_score")]] <- ref$score[i]
     out[[paste0(s, "_percentile")]] <- ref$percentile[i]

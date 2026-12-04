@@ -1,4 +1,8 @@
-# geneticValidity 0.1.0
+# geneticValidity 0.1.1
+
+- Functions renamed to match the package: `validity_axes()` (was `target_axes()`), `validity_fetch()` (was `axes_fetch()`) and `validity_sources()` (was `axes_sources()`). Results are unchanged.
+
+# geneticValidity 0.1.0 (released as targetaxes, renamed before use)
 
 - First release. `target_axes()` reports, for gene and disease pairs, genetic target validity (published ML-GPS and RareGPS gene-phecode scores, with their percentiles and training labels) and the historical launch proportion of the matching genetic support group from a `geneticPoS::karim_pos()` result, as separate columns.
 - `axes_fetch()` downloads each prediction set once from its Zenodo record, checks the published MD5 checksum and caches the needed columns. `axes_sources()` lists the records.

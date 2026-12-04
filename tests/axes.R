@@ -1,9 +1,9 @@
 library(geneticValidity)
-stopifnot(setequal(getNamespaceExports("geneticValidity"), c("target_axes", "axes_sources", "axes_fetch")))
-src <- axes_sources()
+stopifnot(setequal(getNamespaceExports("geneticValidity"), c("validity_axes", "validity_sources", "validity_fetch")))
+src <- validity_sources()
 stopifnot(identical(src$source, c("mlgps", "raregps")), all(nchar(src$md5) == 32L))
 
-# Offline fixtures in the processed layout, cached under the names axes_fetch() looks for.
+# Offline fixtures in the processed layout, cached under the names validity_fetch() looks for.
 dir <- tempfile("cache"); dir.create(dir)
 std <- getFromNamespace("standardize", "geneticValidity")
 ml_raw <- data.frame(Gene = c("PCSK9", "LDLR", "APOB", "PCSK9", "DUP", "DUP"),
@@ -21,12 +21,12 @@ rare_raw <- data.frame(Gene = c("SOD1", "PCSK9"),
 rare <- std(rare_raw, "raregps")
 stopifnot(identical(rare$phecode, c("GU_580.1", "NS_323.3")))
 saveRDS(rare, file.path(dir, paste0("raregps_", src$md5[2], ".rds")))
-stopifnot(identical(axes_fetch("mlgps", dir = dir), file.path(dir, paste0("mlgps_", src$md5[1], ".rds"))))
+stopifnot(identical(validity_fetch("mlgps", dir = dir), file.path(dir, paste0("mlgps_", src$md5[1], ".rds"))))
 
 pairs <- data.frame(gene = c("PCSK9", "LDLR", "PCSK9", "SOD1"),
                     phecode = c("EM_239.1", "EM_239.1", "XX_000", "NS_323.3"),
                     indication_id = c("D006937", "D006937", "D000001", "D016472"))
-r <- target_axes(pairs, dir = dir)
+r <- validity_axes(pairs, dir = dir)
 stopifnot(all.equal(r$mlgps_score, c(.78, .78, NA, NA)),
           identical(r$mlgps_label_indicated, c(TRUE, FALSE, NA, NA)),
           identical(r$mlgps_covered, c(TRUE, TRUE, FALSE, FALSE)),
@@ -40,19 +40,19 @@ karim <- list(candidates = data.frame(
   reference_group = c("supported", NA, NA),
   reference_id = c("karim2026_v3_fig1a_mr_coloc", NA, NA),
   historical_launch_rate = c(20/39, NA, NA)))
-r <- target_axes(pairs, karim = karim, sources = "mlgps", dir = dir)
+r <- validity_axes(pairs, karim = karim, sources = "mlgps", dir = dir)
 stopifnot(r$pos_historical_launch_rate[1] == 20/39,
           r$pos_status[1] == "thresholds_met; thresholds_not_met",
           r$pos_status[2] == "missing_inputs", is.na(r$pos_historical_launch_rate[2]),
           is.na(r$pos_status[3]), !"raregps_score" %in% names(r))
-stopifnot(inherits(try(target_axes(pairs[, 1, drop = FALSE], dir = dir), silent = TRUE), "try-error"),
-          inherits(try(target_axes(pairs[, 1:2], karim = karim, dir = dir), silent = TRUE), "try-error"))
+stopifnot(inherits(try(validity_axes(pairs[, 1, drop = FALSE], dir = dir), silent = TRUE), "try-error"),
+          inherits(try(validity_axes(pairs[, 1:2], karim = karim, dir = dir), silent = TRUE), "try-error"))
 
 if (requireNamespace("geneticPoS", quietly = TRUE)) {
   keys <- data.frame(exposure_id = "P1", outcome_id = "D1", build = "GRCh38", locus_id = "L1")
   mr <- cbind(keys, mr_id = "M1", target_id = "PCSK9", indication_id = "D006937", mr_p = 4e-10,
               l2g_share = .67, l2g_version = "v8", mesh_similarity = .91, measured = TRUE)
   k <- geneticPoS::karim_pos(mr, cbind(keys, coloc_id = "K1", h4 = .93))
-  r <- target_axes(pairs[1, ], karim = k, sources = "mlgps", dir = dir)
+  r <- validity_axes(pairs[1, ], karim = k, sources = "mlgps", dir = dir)
   stopifnot(r$pos_historical_launch_rate == k$benchmark$historical_launch_rate[1])
 }

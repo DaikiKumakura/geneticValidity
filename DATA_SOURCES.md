@@ -1,6 +1,6 @@
 # Data sources
 
-The package ships no prediction data. `axes_fetch()` downloads them from the records below at first use.
+The package ships no prediction data. `validity_fetch()` downloads them from the records below at first use.
 
 | Source | Publication | Record | File (MD5) | Terms |
 |---|---|---|---|---|

@@ -29,7 +29,7 @@ install.packages("geneticValidity", repos = c("https://daikikumakura.r-universe.
 library(geneticValidity)
 pairs <- data.frame(gene = c("PCSK9", "MYH7", "IL23R"),
                     phecode = c("EM_239.1", "CV_414.1", "GI_522.11"))
-target_axes(pairs)   # downloads the predictions once (about 500 MB) and caches them
+validity_axes(pairs)   # downloads the predictions once (about 500 MB) and caches them
 ```
 
 ```text
@@ -44,7 +44,7 @@ To add the clinical axis, give the MeSH ID of the indication and a `geneticPoS::
 ```r
 pairs$indication_id <- c("D006937", "D009202", "D003424")
 k <- geneticPoS::karim_pos(mr, coloc)          # your MR and coloc results
-target_axes(pairs, karim = k)[, c("gene", "mlgps_score", "pos_status", "pos_historical_launch_rate")]
+validity_axes(pairs, karim = k)[, c("gene", "mlgps_score", "pos_status", "pos_historical_launch_rate")]
 ```
 
 ## Reading the columns

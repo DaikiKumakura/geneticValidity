@@ -1,4 +1,4 @@
-axes_sources <- function() {
+validity_sources <- function() {
   data.frame(
     source = c("mlgps", "raregps"),
     score = c("ML-GPS", "RareGPS"),
@@ -19,9 +19,9 @@ axes_sources <- function() {
 }
 
 
-axes_fetch <- function(source = c("mlgps", "raregps"), dir = tools::R_user_dir("geneticValidity", "cache"), quiet = FALSE) {
+validity_fetch <- function(source = c("mlgps", "raregps"), dir = tools::R_user_dir("geneticValidity", "cache"), quiet = FALSE) {
   source <- match.arg(source)
-  info <- axes_sources()[axes_sources()$source == source, ]
+  info <- validity_sources()[validity_sources()$source == source, ]
   processed <- file.path(dir, paste0(source, "_", info$md5, ".rds"))
   if (file.exists(processed)) return(processed)
   dir.create(dir, recursive = TRUE, showWarnings = FALSE)

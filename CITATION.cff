@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Kumakura
     given-names: Daiki
-version: 0.1.0
+version: 0.1.1
 doi: 10.5281/zenodo.24814770
 license: GPL-3.0-only
 repository-code: https://github.com/DaikiKumakura/geneticValidity

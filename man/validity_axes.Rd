@@ -1,7 +1,7 @@
-\name{target_axes}
-\alias{target_axes}
+\name{validity_axes}
+\alias{validity_axes}
 \title{Assess genetic target validity and historical clinical success separately}
-\usage{target_axes(pairs, karim = NULL, sources = c("mlgps", "raregps"),
+\usage{validity_axes(pairs, karim = NULL, sources = c("mlgps", "raregps"),
             dir = tools::R_user_dir("geneticValidity", "cache"))}
 \arguments{
 \item{pairs}{Data frame, or a local CSV/TSV file, with columns gene (HGNC
@@ -34,7 +34,7 @@ indication in the training labels of that source; its score is then not an
 independent prediction.
 
 The predictions are downloaded at first use, checked against the MD5
-checksums of their Zenodo records and cached; see \code{\link{axes_fetch}}.}
+checksums of their Zenodo records and cached; see \code{\link{validity_fetch}}.}
 \value{The input pairs with, for each source, score, percentile,
 label_indicated and covered columns, and pos_status, pos_reference_id and
 pos_historical_launch_rate from geneticPoS.}
@@ -43,6 +43,6 @@ pos_historical_launch_rate from geneticPoS.}
 pairs <- data.frame(gene = c("PCSK9", "IL23R"),
                     phecode = c("EM_239.1", "GI_522.11"),
                     indication_id = c("D006937", "D003424"))
-target_axes(pairs, sources = "mlgps")
+validity_axes(pairs, sources = "mlgps")
 }
 }

@@ -1,7 +1,7 @@
-\name{axes_fetch}
-\alias{axes_fetch}
+\name{validity_fetch}
+\alias{validity_fetch}
 \title{Download, verify and cache a prediction set}
-\usage{axes_fetch(source = c("mlgps", "raregps"),
+\usage{validity_fetch(source = c("mlgps", "raregps"),
            dir = tools::R_user_dir("geneticValidity", "cache"), quiet = FALSE)}
 \arguments{
 \item{source}{"mlgps" or "raregps".}
@@ -16,6 +16,6 @@ RDS file. Later calls reuse the cache.}
 \value{The path of the cached RDS file.}
 \examples{
 \dontrun{
-axes_fetch("raregps")
+validity_fetch("raregps")
 }
 }
