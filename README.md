@@ -2,6 +2,7 @@
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/DaikiKumakura/geneticValidity/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/DaikiKumakura/geneticValidity/actions/workflows/R-CMD-check.yaml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24814770.svg)](https://doi.org/10.5281/zenodo.24814770)
 <!-- badges: end -->
 
 `geneticValidity` reports two things about a gene and a disease, side by side and never merged into one number:
