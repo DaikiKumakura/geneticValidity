@@ -7,7 +7,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/DaikiKumakura/geneticValidity/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/DaikiKumakura/geneticValidity/blob/v0.1.1/DESCRIPTION)
 
 Kumakura D (2026). *geneticValidity: Genetic Target Validity Scores
 Beside Clinical Success Benchmarks*. R package version 0.1.1,
