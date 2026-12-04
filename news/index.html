@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">geneticValidity</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.1</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -29,16 +29,21 @@
   <main id="main" class="col-md-9"><div class="page-header">
 
       <h1>Changelog</h1>
-      <small>Source: <a href="https://github.com/DaikiKumakura/geneticValidity/blob/v0.1.0/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
+      <small>Source: <a href="https://github.com/DaikiKumakura/geneticValidity/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="0.1.0" id="geneticvalidity-010">geneticValidity 0.1.0<a class="anchor" aria-label="anchor" href="#geneticvalidity-010"></a></h2>
-<ul><li>First release. <code><a href="../reference/target_axes.html">target_axes()</a></code> reports, for gene and disease pairs, genetic target validity (published ML-GPS and RareGPS gene-phecode scores, with their percentiles and training labels) and the historical launch proportion of the matching genetic support group from a <code><a href="https://rdrr.io/pkg/geneticPoS/man/karim_pos.html" class="external-link">geneticPoS::karim_pos()</a></code> result, as separate columns.</li>
-<li>
-<code><a href="../reference/axes_fetch.html">axes_fetch()</a></code> downloads each prediction set once from its Zenodo record, checks the published MD5 checksum and caches the needed columns. <code><a href="../reference/axes_sources.html">axes_sources()</a></code> lists the records.</li>
+<h2 class="pkg-version" data-toc-text="0.1.1" id="geneticvalidity-011">geneticValidity 0.1.1<a class="anchor" aria-label="anchor" href="#geneticvalidity-011"></a></h2>
+<ul><li>Functions renamed to match the package: <code><a href="../reference/validity_axes.html">validity_axes()</a></code> (was <code>target_axes()</code>), <code><a href="../reference/validity_fetch.html">validity_fetch()</a></code> (was <code>axes_fetch()</code>) and <code><a href="../reference/validity_sources.html">validity_sources()</a></code> (was <code>axes_sources()</code>). Results are unchanged.</li>
 </ul></div>
-  </main></div>
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.1.0" id="geneticvalidity-010-released-as-targetaxes-renamed-before-use">geneticValidity 0.1.0 (released as targetaxes, renamed before use)<a class="anchor" aria-label="anchor" href="#geneticvalidity-010-released-as-targetaxes-renamed-before-use"></a></h2>
+<ul><li>First release. <code>target_axes()</code> reports, for gene and disease pairs, genetic target validity (published ML-GPS and RareGPS gene-phecode scores, with their percentiles and training labels) and the historical launch proportion of the matching genetic support group from a <code><a href="https://rdrr.io/pkg/geneticPoS/man/karim_pos.html" class="external-link">geneticPoS::karim_pos()</a></code> result, as separate columns.</li>
+<li>
+<code>axes_fetch()</code> downloads each prediction set once from its Zenodo record, checks the published MD5 checksum and caches the needed columns. <code>axes_sources()</code> lists the records.</li>
+</ul></div>
+  </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
+    </nav></aside></div>
 
 
     <footer><div class="pkgdown-footer-left">

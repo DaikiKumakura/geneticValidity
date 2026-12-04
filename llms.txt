@@ -31,7 +31,7 @@ install.packages("geneticValidity", repos = c("https://daikikumakura.r-universe.
 library(geneticValidity)
 pairs <- data.frame(gene = c("PCSK9", "MYH7", "IL23R"),
                     phecode = c("EM_239.1", "CV_414.1", "GI_522.11"))
-target_axes(pairs)   # downloads the predictions once (about 500 MB) and caches them
+validity_axes(pairs)   # downloads the predictions once (about 500 MB) and caches them
 ```
 
 ``` text
@@ -49,7 +49,7 @@ result:
 
 pairs$indication_id <- c("D006937", "D009202", "D003424")
 k <- geneticPoS::karim_pos(mr, coloc)          # your MR and coloc results
-target_axes(pairs, karim = k)[, c("gene", "mlgps_score", "pos_status", "pos_historical_launch_rate")]
+validity_axes(pairs, karim = k)[, c("gene", "mlgps_score", "pos_status", "pos_historical_launch_rate")]
 ```
 
 ## Reading the columns
@@ -95,11 +95,11 @@ under CC BY 4.0.
 
 ## Functions
 
-- [`target_axes()`](https://daikikumakura.github.io/geneticValidity/reference/target_axes.md)
+- [`validity_axes()`](https://daikikumakura.github.io/geneticValidity/reference/validity_axes.md)
   : Assess genetic target validity and historical clinical success
   separately
-- [`axes_sources()`](https://daikikumakura.github.io/geneticValidity/reference/axes_sources.md)
+- [`validity_sources()`](https://daikikumakura.github.io/geneticValidity/reference/validity_sources.md)
   : Prediction sets used for the genetic target validity axis
-- [`axes_fetch()`](https://daikikumakura.github.io/geneticValidity/reference/axes_fetch.md)
+- [`validity_fetch()`](https://daikikumakura.github.io/geneticValidity/reference/validity_fetch.md)
   : Download, verify and cache a prediction set
 

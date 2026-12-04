@@ -1,7 +1,7 @@
 # Data sources
 
 The package ships no prediction data.
-[`axes_fetch()`](https://daikikumakura.github.io/geneticValidity/reference/axes_fetch.md)
+[`validity_fetch()`](https://daikikumakura.github.io/geneticValidity/reference/validity_fetch.md)
 downloads them from the records below at first use.
 
 | Source | Publication | Record | File (MD5) | Terms |

@@ -21,7 +21,7 @@
 
     <a class="navbar-brand me-2" href="index.html">geneticValidity</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.1</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -73,7 +73,7 @@
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/DaikiKumakura/geneticValidity" class="external-link">geneticValidity</a></span><span class="op">)</span></span>
 <span><span class="va">pairs</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span>gene <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"PCSK9"</span>, <span class="st">"MYH7"</span>, <span class="st">"IL23R"</span><span class="op">)</span>,</span>
 <span>                    phecode <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"EM_239.1"</span>, <span class="st">"CV_414.1"</span>, <span class="st">"GI_522.11"</span><span class="op">)</span><span class="op">)</span></span>
-<span><span class="fu"><a href="reference/target_axes.html">target_axes</a></span><span class="op">(</span><span class="va">pairs</span><span class="op">)</span>   <span class="co"># downloads the predictions once (about 500 MB) and caches them</span></span></code></pre></div>
+<span><span class="fu"><a href="reference/validity_axes.html">validity_axes</a></span><span class="op">(</span><span class="va">pairs</span><span class="op">)</span>   <span class="co"># downloads the predictions once (about 500 MB) and caches them</span></span></code></pre></div>
 <pre class="text"><code>   gene   phecode mlgps_score mlgps_percentile mlgps_label_indicated mlgps_covered raregps_score ...
 1 PCSK9  EM_239.1   0.7806576        0.9999992                  TRUE          TRUE            NA
 2  MYH7  CV_414.1   0.5969981        0.9997871                  TRUE          TRUE         0.577
@@ -82,7 +82,7 @@
 <div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">pairs</span><span class="op">$</span><span class="va">indication_id</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"D006937"</span>, <span class="st">"D009202"</span>, <span class="st">"D003424"</span><span class="op">)</span></span>
 <span><span class="va">k</span> <span class="op">&lt;-</span> <span class="fu">geneticPoS</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/geneticPoS/man/karim_pos.html" class="external-link">karim_pos</a></span><span class="op">(</span><span class="va">mr</span>, <span class="va">coloc</span><span class="op">)</span>          <span class="co"># your MR and coloc results</span></span>
-<span><span class="fu"><a href="reference/target_axes.html">target_axes</a></span><span class="op">(</span><span class="va">pairs</span>, karim <span class="op">=</span> <span class="va">k</span><span class="op">)</span><span class="op">[</span>, <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"gene"</span>, <span class="st">"mlgps_score"</span>, <span class="st">"pos_status"</span>, <span class="st">"pos_historical_launch_rate"</span><span class="op">)</span><span class="op">]</span></span></code></pre></div>
+<span><span class="fu"><a href="reference/validity_axes.html">validity_axes</a></span><span class="op">(</span><span class="va">pairs</span>, karim <span class="op">=</span> <span class="va">k</span><span class="op">)</span><span class="op">[</span>, <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"gene"</span>, <span class="st">"mlgps_score"</span>, <span class="st">"pos_status"</span>, <span class="st">"pos_historical_launch_rate"</span><span class="op">)</span><span class="op">]</span></span></code></pre></div>
 </div>
 <div class="section level2">
 <h2 id="reading-the-columns">Reading the columns<a class="anchor" aria-label="anchor" href="#reading-the-columns"></a>
@@ -177,6 +177,7 @@
 <h2 data-toc-skip>Dev status</h2>
 <ul class="list-unstyled">
 <li><a href="https://github.com/DaikiKumakura/geneticValidity/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/DaikiKumakura/geneticValidity/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a></li>
+<li><a href="https://doi.org/10.5281/zenodo.24814770" class="external-link"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24814770.svg" alt="DOI"></a></li>
 </ul>
 </div>
 
