@@ -60,6 +60,8 @@ validity_axes(pairs, karim = k)[, c("gene", "mlgps_score", "pos_status", "pos_hi
 
 ## Citation
 
+Kumakura, D. (2026). *geneticValidity* [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.24814770](https://doi.org/10.5281/zenodo.24814770)
+
 Cite this package (`citation("geneticValidity")`, [`CITATION.cff`](CITATION.cff)) and the publications of the scores
 you use, listed in [DATA_SOURCES.md](DATA_SOURCES.md). This package is not affiliated with their authors.
 
