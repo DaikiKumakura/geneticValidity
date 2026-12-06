@@ -86,51 +86,22 @@
 <span><span class="fu"><a href="reference/validity_axes.html">validity_axes</a></span><span class="op">(</span><span class="va">pairs</span>, karim <span class="op">=</span> <span class="va">k</span><span class="op">)</span><span class="op">[</span>, <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"gene"</span>, <span class="st">"mlgps_score"</span>, <span class="st">"pos_status"</span>, <span class="st">"pos_historical_launch_rate"</span><span class="op">)</span><span class="op">]</span></span></code></pre></div>
 </div>
 <div class="section level2">
-<h2 id="reading-the-columns">Reading the columns<a class="anchor" aria-label="anchor" href="#reading-the-columns"></a>
+<h2 id="documentation">Documentation<a class="anchor" aria-label="anchor" href="#documentation"></a>
 </h2>
-<table class="table">
-<colgroup>
-<col width="50%">
-<col width="50%">
-</colgroup>
-<thead><tr>
-<th>Column</th>
-<th>Meaning</th>
-</tr></thead>
-<tbody>
-<tr>
-<td>
-<code>&lt;source&gt;_score</code>, <code>&lt;source&gt;_percentile</code>
-</td>
-<td>Published score and its percentile among all pairs of that source</td>
-</tr>
-<tr>
-<td><code>&lt;source&gt;_label_indicated</code></td>
-<td>The pair was already an indication in that source’s training labels: its score is not an independent prediction</td>
-</tr>
-<tr>
-<td><code>&lt;source&gt;_covered</code></td>
-<td>The phecode belongs to that source; <code>FALSE</code> means “not scored”, not “low score”</td>
-</tr>
-<tr>
-<td>
-<code>pos_status</code>, <code>pos_historical_launch_rate</code>
-</td>
-<td>geneticPoS verdicts for the gene and indication, and the launch proportion of the support group when it applies</td>
-</tr>
-</tbody>
-</table>
-<p>phecodeX and MeSH are not mapped to each other: supply both IDs. ML-GPS covers 112 common chronic disease phecodes and RareGPS 161 uncommon and rare ones.</p>
+<ul>
+<li>
+<a href="https://daikikumakura.github.io/geneticValidity/">Package website</a> (reference and articles)</li>
+<li>
+<a href="README-GUIDE.html">README-GUIDE.md</a>: meaning of every output column, coverage and full limitations</li>
+</ul>
 </div>
 <div class="section level2">
 <h2 id="limitations">Limitations<a class="anchor" aria-label="anchor" href="#limitations"></a>
 </h2>
 <ul>
-<li>The scores were trained to recognise gene–phecode pairs with a drug indication at any phase. They are not probabilities of approval, and most of their validation comes from their developers.</li>
+<li>The scores recognise gene–phecode pairs with a drug indication at any phase; they are not probabilities of approval.</li>
 <li>The launch proportion is a past group outcome, not a probability for the pair.</li>
-<li>The original genetic priority score (Duffy et al. 2024) is not included; see <a href="DATA_SOURCES.html">DATA_SOURCES.md</a>.</li>
-<li>
-<code>reproducibility/check_published_values.R</code> checks returned values against the published files.</li>
+<li>Details: <a href="README-GUIDE.html#limitations">README-GUIDE.md</a>.</li>
 </ul>
 </div>
 <div class="section level2">
