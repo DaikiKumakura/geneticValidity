@@ -63,7 +63,9 @@ checksums of their Zenodo records and cached; see
 
 The input pairs with, for each source, score, percentile,
 label_indicated and covered columns, and pos_status, pos_reference_id
-and pos_historical_launch_rate from geneticPoS.
+and pos_historical_launch_rate from geneticPoS. The attribute
+`"sources"` holds the Zenodo record, file and MD5 of each prediction set
+used.
 
 ## Examples
 

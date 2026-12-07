@@ -70,6 +70,13 @@ genetic support group of the Karim et al. benchmark. It is the share of
 past programmes in that group that reached launch, not a probability for
 your pair.
 
+For scale: across past drug programmes, those whose target and
+indication had human genetic support were about 2.6 times as likely to
+progress from phase I to launch as those without (Minikel et al.,
+*Nature* 629:624–629, 2024,
+[doi:10.1038/s41586-024-07316-0](https://doi.org/10.1038/s41586-024-07316-0)).
+That ratio describes groups of programmes, not any single pair.
+
 ## 4. Interpret the two axes together
 
 The two axes answer different questions and are never combined into one

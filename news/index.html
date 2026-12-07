@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">geneticValidity</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.1</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.1.9000</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -33,6 +33,13 @@
       <small>Source: <a href="https://github.com/DaikiKumakura/geneticValidity/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="development version" id="geneticvalidity-development-version">geneticValidity (development version)<a class="anchor" aria-label="anchor" href="#geneticvalidity-development-version"></a></h2>
+<ul><li>
+<code><a href="../reference/validity_axes.html">validity_axes()</a></code> results carry a <code>"sources"</code> attribute with the Zenodo record, file and MD5 of each prediction set used, so results from future releases of ML-GPS or RareGPS can be told apart. Values are unchanged.</li>
+<li>DESCRIPTION states <code>Depends: R (&gt;= 4.0.0)</code> (needed for <code><a href="https://rdrr.io/r/tools/userdir.html" class="external-link">tools::R_user_dir()</a></code>).</li>
+<li>CI: R-CMD-check also runs on R-devel and the previous R release; the pkgdown deploy action moves to a Node 24 version; a weekly job reports new versions of the Zenodo prediction records.</li>
+</ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.1.1" id="geneticvalidity-011">geneticValidity 0.1.1<a class="anchor" aria-label="anchor" href="#geneticvalidity-011"></a></h2>
 <ul><li>Functions renamed to match the package: <code><a href="../reference/validity_axes.html">validity_axes()</a></code> (was <code>target_axes()</code>), <code><a href="../reference/validity_fetch.html">validity_fetch()</a></code> (was <code>axes_fetch()</code>) and <code><a href="../reference/validity_sources.html">validity_sources()</a></code> (was <code>axes_sources()</code>). Results are unchanged.</li>

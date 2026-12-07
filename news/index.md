@@ -1,5 +1,17 @@
 # Changelog
 
+## geneticValidity (development version)
+
+- [`validity_axes()`](https://daikikumakura.github.io/geneticValidity/reference/validity_axes.md)
+  results carry a `"sources"` attribute with the Zenodo record, file and
+  MD5 of each prediction set used, so results from future releases of
+  ML-GPS or RareGPS can be told apart. Values are unchanged.
+- DESCRIPTION states `Depends: R (>= 4.0.0)` (needed for
+  [`tools::R_user_dir()`](https://rdrr.io/r/tools/userdir.html)).
+- CI: R-CMD-check also runs on R-devel and the previous R release; the
+  pkgdown deploy action moves to a Node 24 version; a weekly job reports
+  new versions of the Zenodo prediction records.
+
 ## geneticValidity 0.1.1
 
 - Functions renamed to match the package:
