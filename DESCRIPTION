@@ -1,7 +1,7 @@
 Package: geneticValidity
 Type: Package
 Title: Genetic Target Validity Scores Beside Clinical Success Benchmarks
-Version: 0.1.1
+Version: 0.1.1.9000
 Authors@R: person("Daiki", "Kumakura", role = c("aut", "cre"),
     email = "55353329+DaikiKumakura@users.noreply.github.com")
 Description: Returns, for user-supplied gene and disease pairs, two separate
@@ -12,6 +12,7 @@ Description: Returns, for user-supplied gene and disease pairs, two separate
     group from 'geneticPoS'. The predictions are downloaded once from their
     Zenodo records, checked against the published MD5 checksums and cached.
 License: GPL-3
+Depends: R (>= 4.0.0)
 URL: https://github.com/DaikiKumakura/geneticValidity
 BugReports: https://github.com/DaikiKumakura/geneticValidity/issues
 Encoding: UTF-8

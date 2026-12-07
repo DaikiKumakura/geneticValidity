@@ -44,5 +44,8 @@ validity_axes <- function(pairs, karim = NULL, sources = c("mlgps", "raregps"),
       }
     }
   }
+  # Record which published prediction files the scores came from.
+  attr(out, "sources") <- validity_sources()[match(sources, validity_sources()$source),
+                                             c("source", "record_doi", "file", "md5")]
   out
 }

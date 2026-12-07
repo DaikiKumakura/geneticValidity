@@ -37,7 +37,8 @@ The predictions are downloaded at first use, checked against the MD5
 checksums of their Zenodo records and cached; see \code{\link{validity_fetch}}.}
 \value{The input pairs with, for each source, score, percentile,
 label_indicated and covered columns, and pos_status, pos_reference_id and
-pos_historical_launch_rate from geneticPoS.}
+pos_historical_launch_rate from geneticPoS. The attribute \code{"sources"}
+holds the Zenodo record, file and MD5 of each prediction set used.}
 \examples{
 \dontrun{
 pairs <- data.frame(gene = c("PCSK9", "IL23R"),

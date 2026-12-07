@@ -41,6 +41,7 @@ karim <- list(candidates = data.frame(
   reference_id = c("karim2026_v3_fig1a_mr_coloc", NA, NA),
   historical_launch_rate = c(20/39, NA, NA)))
 r <- validity_axes(pairs, karim = karim, sources = "mlgps", dir = dir)
+stopifnot(identical(attr(r, "sources")$source, "mlgps"), identical(attr(r, "sources")$md5, src$md5[1]))
 stopifnot(r$pos_historical_launch_rate[1] == 20/39,
           r$pos_status[1] == "thresholds_met; thresholds_not_met",
           r$pos_status[2] == "missing_inputs", is.na(r$pos_historical_launch_rate[2]),

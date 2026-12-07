@@ -1,0 +1,33 @@
+on:
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+
+name: zenodo-watch
+
+permissions: read-all
+
+# Fails when a prediction record has a newer version or its file checksum no longer
+# matches R/sources.R, so a new ML-GPS or RareGPS release is noticed.
+jobs:
+  zenodo-watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Compare Zenodo records with R/sources.R
+        run: |
+          status=0
+          for rec in 14905752 17689651; do
+            latest=$(curl -fsSL "https://zenodo.org/api/records/$rec/versions/latest" | jq -r .id)
+            if [ "$latest" != "$rec" ]; then
+              echo "::error::Zenodo record $rec has a newer version: $latest"; status=1
+            fi
+            for md5 in $(curl -fsSL "https://zenodo.org/api/records/$rec" | jq -r '.files[].checksum | sub("^md5:"; "")'); do
+              grep -q "$md5" R/sources.R && found=1
+            done
+            if [ "${found:-0}" != 1 ]; then
+              echo "::error::No file of record $rec matches an MD5 in R/sources.R"; status=1
+            fi
+            unset found
+          done
+          exit $status
