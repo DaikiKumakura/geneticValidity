@@ -8,6 +8,13 @@ template:
     border-color: "#dddddd"
     line-height-base: 1.65
     headings-font-weight: 500
+navbar:
+  structure:
+    left: [intro, reference, articles, tutorials, news, portfolio]
+  components:
+    portfolio:
+      text: Portfolio
+      href: https://daikikumakura.github.io/software/geneticvalidity.html
 reference:
   - title: Functions
     contents: [validity_axes, validity_sources, validity_fetch]
