@@ -1,16 +1,15 @@
-<urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
-<url><loc>https://daikikumakura.github.io/geneticValidity/404.html</loc></url>
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://daikikumakura.github.io/geneticValidity/DATA_SOURCES.html</loc></url>
 <url><loc>https://daikikumakura.github.io/geneticValidity/LICENSE-text.html</loc></url>
 <url><loc>https://daikikumakura.github.io/geneticValidity/README-GUIDE.html</loc></url>
-<url><loc>https://daikikumakura.github.io/geneticValidity/articles/index.html</loc></url>
+<url><loc>https://daikikumakura.github.io/geneticValidity/articles/</loc></url>
 <url><loc>https://daikikumakura.github.io/geneticValidity/articles/two-axes.html</loc></url>
 <url><loc>https://daikikumakura.github.io/geneticValidity/authors.html</loc></url>
-<url><loc>https://daikikumakura.github.io/geneticValidity/index.html</loc></url>
-<url><loc>https://daikikumakura.github.io/geneticValidity/news/index.html</loc></url>
-<url><loc>https://daikikumakura.github.io/geneticValidity/reference/index.html</loc></url>
+<url><loc>https://daikikumakura.github.io/geneticValidity/</loc></url>
+<url><loc>https://daikikumakura.github.io/geneticValidity/news/</loc></url>
+<url><loc>https://daikikumakura.github.io/geneticValidity/reference/</loc></url>
 <url><loc>https://daikikumakura.github.io/geneticValidity/reference/validity_axes.html</loc></url>
 <url><loc>https://daikikumakura.github.io/geneticValidity/reference/validity_fetch.html</loc></url>
 <url><loc>https://daikikumakura.github.io/geneticValidity/reference/validity_sources.html</loc></url>
 </urlset>
-
