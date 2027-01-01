@@ -11,12 +11,12 @@ Source:
 
 Kumakura D (2027). *geneticValidity: Genetic Target Validity Scores
 Beside Clinical Success Benchmarks*. R package version 0.1.1.9000,
-<https://github.com/DaikiKumakura/geneticValidity>.
+<https://daikikumakura.github.io/geneticValidity/>.
 
     @Manual{,
       title = {geneticValidity: Genetic Target Validity Scores Beside Clinical Success Benchmarks},
       author = {Daiki Kumakura},
       year = {2027},
       note = {R package version 0.1.1.9000},
-      url = {https://github.com/DaikiKumakura/geneticValidity},
+      url = {https://daikikumakura.github.io/geneticValidity/},
     }

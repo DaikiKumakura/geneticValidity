@@ -73,7 +73,7 @@ clinical axis later, also give the MeSH ID of the indication. phecodeX
 and MeSH are not mapped to each other by the package: choose both
 yourself.</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/DaikiKumakura/geneticValidity" class="external-link">geneticValidity</a></span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://daikikumakura.github.io/geneticValidity/">geneticValidity</a></span><span class="op">)</span></span>
 <span><span class="va">pairs</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span></span>
 <span>  gene          <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"PCSK9"</span>,    <span class="st">"MYH7"</span>,     <span class="st">"SOD1"</span>,     <span class="st">"IL23R"</span><span class="op">)</span>,</span>
 <span>  phecode       <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"EM_239.1"</span>, <span class="st">"CV_414.1"</span>, <span class="st">"NS_323.3"</span>, <span class="st">"GI_522.11"</span><span class="op">)</span>,</span>
@@ -113,12 +113,12 @@ an ML-GPS score with a RareGPS score.</li>
 <h2 id="attach-the-clinical-axis">3. Attach the clinical axis<a class="anchor" aria-label="anchor" href="#attach-the-clinical-axis"></a>
 </h2>
 <p>The clinical axis comes from your own Mendelian randomization and
-colocalization results, checked by <code><a href="https://rdrr.io/pkg/geneticPoS/man/karim_pos.html" class="external-link">geneticPoS::karim_pos()</a></code>.
+colocalization results, checked by <code><a href="https://daikikumakura.github.io/geneticPoS/reference/karim_pos.html" class="external-link">geneticPoS::karim_pos()</a></code>.
 Its <code>target_id</code> must be the same gene symbol and its
 <code>indication_id</code> the same MeSH ID as in
 <code>pairs</code>.</p>
 <div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="va">k</span> <span class="op">&lt;-</span> <span class="fu">geneticPoS</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/geneticPoS/man/karim_pos.html" class="external-link">karim_pos</a></span><span class="op">(</span><span class="va">mr</span>, <span class="va">coloc</span><span class="op">)</span>   <span class="co"># mr and coloc are your result tables</span></span>
+<code class="sourceCode R"><span><span class="va">k</span> <span class="op">&lt;-</span> <span class="fu">geneticPoS</span><span class="fu">::</span><span class="fu"><a href="https://daikikumakura.github.io/geneticPoS/reference/karim_pos.html" class="external-link">karim_pos</a></span><span class="op">(</span><span class="va">mr</span>, <span class="va">coloc</span><span class="op">)</span>   <span class="co"># mr and coloc are your result tables</span></span>
 <span><span class="va">both</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/validity_axes.html">validity_axes</a></span><span class="op">(</span><span class="va">pairs</span>, karim <span class="op">=</span> <span class="va">k</span><span class="op">)</span></span>
 <span><span class="va">both</span><span class="op">[</span>, <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"gene"</span>, <span class="st">"mlgps_score"</span>, <span class="st">"raregps_score"</span>, <span class="st">"pos_status"</span>, <span class="st">"pos_historical_launch_rate"</span><span class="op">)</span><span class="op">]</span></span></code></pre></div>
 <p><code>pos_historical_launch_rate</code> is filled only when the pair

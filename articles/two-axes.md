@@ -54,7 +54,7 @@ Read the columns in this order:
 
 The clinical axis comes from your own Mendelian randomization and
 colocalization results, checked by
-[`geneticPoS::karim_pos()`](https://rdrr.io/pkg/geneticPoS/man/karim_pos.html).
+[`geneticPoS::karim_pos()`](https://daikikumakura.github.io/geneticPoS/reference/karim_pos.html).
 Its `target_id` must be the same gene symbol and its `indication_id` the
 same MeSH ID as in `pairs`.
 

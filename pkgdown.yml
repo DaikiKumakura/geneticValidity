@@ -3,7 +3,7 @@ pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
   articles/two-axes: two-axes.html
-last_built: 2027-01-01T10:52Z
+last_built: 2027-01-01T10:56Z
 urls:
   reference: https://daikikumakura.github.io/geneticValidity/reference
   article: https://daikikumakura.github.io/geneticValidity/articles

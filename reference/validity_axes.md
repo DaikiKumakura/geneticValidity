@@ -11,7 +11,7 @@ approval.
 
 Clinical success: the historical phase I to launch proportion of the
 genetic support group that the pair falls into in
-[`geneticPoS::karim_pos()`](https://rdrr.io/pkg/geneticPoS/man/karim_pos.html).
+[`geneticPoS::karim_pos()`](https://daikikumakura.github.io/geneticPoS/reference/karim_pos.html).
 It is a past group outcome, not a probability for the pair.
 
 ## Usage
@@ -32,7 +32,7 @@ validity_axes(pairs, karim = NULL, sources = c("mlgps", "raregps"),
 - karim:
 
   Optional result of
-  [`geneticPoS::karim_pos()`](https://rdrr.io/pkg/geneticPoS/man/karim_pos.html)
+  [`geneticPoS::karim_pos()`](https://daikikumakura.github.io/geneticPoS/reference/karim_pos.html)
   for the same genes and indications.
 
 - sources:

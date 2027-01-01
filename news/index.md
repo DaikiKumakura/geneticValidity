@@ -28,7 +28,7 @@
   genetic target validity (published ML-GPS and RareGPS gene-phecode
   scores, with their percentiles and training labels) and the historical
   launch proportion of the matching genetic support group from a
-  [`geneticPoS::karim_pos()`](https://rdrr.io/pkg/geneticPoS/man/karim_pos.html)
+  [`geneticPoS::karim_pos()`](https://daikikumakura.github.io/geneticPoS/reference/karim_pos.html)
   result, as separate columns.
 - `axes_fetch()` downloads each prediction set once from its Zenodo
   record, checks the published MD5 checksum and caches the needed

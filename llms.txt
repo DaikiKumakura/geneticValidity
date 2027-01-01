@@ -42,7 +42,7 @@ validity_axes(pairs)   # downloads the predictions once (about 500 MB) and cache
 ```
 
 To add the clinical axis, give the MeSH ID of the indication and a
-[`geneticPoS::karim_pos()`](https://rdrr.io/pkg/geneticPoS/man/karim_pos.html)
+[`geneticPoS::karim_pos()`](https://daikikumakura.github.io/geneticPoS/reference/karim_pos.html)
 result:
 
 ``` r
